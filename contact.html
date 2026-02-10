@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact -Aliane's GreenThumb Gardens</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <header>
+        <!-- Same navigation -->
+    </header>
+
+    <main class="contact-container">
+        <section class="contact-form">
+            <h2>Get in Touch</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" required>
+                    <span class="error" id="nameError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" required>
+                    <span class="error" id="emailError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="service">Service Interested In</label>
+                    <select id="service">
+                        <option value="">Select a service</option>
+                        <option value="design">Garden Design</option>
+                        <option value="maintenance">Maintenance</option>
+                        <option value="workshop">Garden Consultation</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" rows="5" required></textarea>
+                    <span class="error" id="messageError"></span>
+                </div>
+                
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+
+        <section class="contact-info">
+            <h3>Contact Details</h3>
+            <address>
+                <p><strong>Address:</strong> 123 Garden Street, Asia,Europe and new zealand</p>
+                <p><strong>Phone:</strong>0786532915</p>
+                <p><strong>Email:</strong> hello@greenthumbgardens.com</p>
+                <p><strong>Hours:</strong> Mon-Fri, 9am-6pm</p>
+            </address>
+        </section>
+    </main>
+
+    <footer>
+        <!-- Same footer -->
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
